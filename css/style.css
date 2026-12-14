@@ -1385,9 +1385,9 @@ letter-spacing: 0.1rem;
 }
 
 .terminal-content { 
-    height: 100vh;
     overflow-y: auto;
-    padding-bottom: calc(.25rem * 30);
+    padding-block: calc(.25rem * 5);
+    padding-inline: calc(.25rem * 2);
 }
 
 .teach-prompt span {
